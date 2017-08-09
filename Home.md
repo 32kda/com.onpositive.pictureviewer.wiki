@@ -17,10 +17,10 @@ _Dmitry Karpenko_
 Please use the following update site URL to install Pictureviewer plugin into Eclipse: https://32kda.github.io/com.onpositive.pictureviewer/ If installation fails - you can try removing com.onpositive.pictureviewer.jar from %eclipse installation%/plugins folder and launching Eclipse from console, using eclipse -clean command. After that - try to install it using update site above, as usual.
 
 ## Usage
-You can open view using Window->Show view...-> Other>Pictures/Images Viewer
+You can open view using Window->Show view...-> Other>Pictures/Images Viewer.
 View has two tabs, for Target Platform and Workspace images, image category name corresponds to containing bundle name.
 You can use filter string in the top part of the view to filter images by file name.
-Use Ctrl+C or context menu to copy some image. You can paste it in Eclipse (Project/Package exporer), as well as in file manager. Image name and path within plugin would be pasted if pasting into text editor.
+Use Ctrl+C or context menu to copy selected image. You can paste it as file into Eclipse (Project/Package Exporer), as well as into file manager. Image name and path within plugin would be pasted if pasting into text editor.
 
 ## License
 
